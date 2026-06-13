@@ -8,6 +8,7 @@
     "smoke": "node scripts/smoke-dashboard.mjs",
     "build": "npm run check && node scripts/prepare-public.mjs",
     "vercel:build": "vercel build --prod",
+    "git:connect": "vercel git connect git@github.com:adsDDoS/grothos-public-dashboard.git --scope adsddosss-4657s-projects",
     "deploy": "vercel deploy --prebuilt --prod --scope adsddosss-4657s-projects"
   }
 }

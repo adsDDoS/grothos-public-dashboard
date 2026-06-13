@@ -47,6 +47,47 @@ Use `/?demo=reset` before each manual run.
 
 ## Deploy
 
+### GitHub/Vercel Git Deployment
+
+Current local remote:
+
+```sh
+git remote -v
+# origin git@github.com:adsDDoS/grothos-public-dashboard.git
+```
+
+Target source repo:
+
+```text
+git@github.com:adsDDoS/grothos-public-dashboard.git
+```
+
+To make production update from commits/PRs:
+
+1. Create the GitHub repo `adsDDoS/grothos-public-dashboard`.
+2. Push the durable source:
+
+```sh
+git push -u origin main
+```
+
+3. Add a GitHub Login Connection to the Vercel account/team `adsddosss-4657s-projects`.
+4. Connect the linked Vercel project:
+
+```sh
+npm run git:connect
+```
+
+5. Verify the project is Git-backed:
+
+```sh
+npx vercel project inspect dashboard --scope adsddosss-4657s-projects
+```
+
+After this, use GitHub commits/PRs as the production deploy path. Keep prebuilt deploy as an emergency fallback only.
+
+### Prebuilt Fallback
+
 The folder must be linked to the existing Vercel project:
 
 ```sh
